@@ -1,0 +1,7 @@
+طلب حذف الحساب والبيانات | سوة
+
+استخدم خيار «طلب حذف الحساب» داخل التطبيق. يُرسل الطلب إلى HR في الشركة المرتبطة بحسابك، ولا يرسل إلى بريد دعم عام لسوة. تتحقق الشركة من الهوية وتراجع سجلات العمل التي يلزم الاحتفاظ بها، وتبلغك بما سيتم حذفه. إرسال الطلب لا يحذف الحساب فوراً، وحذف التطبيق لا يحذف بيانات الخادم.
+
+Account and data deletion | Sawa
+
+Use “Request account deletion” in the app. The request is sent to HR at the company linked to your account, not to a general Sawa support email. The company verifies your identity, reviews any work records it must retain, and informs you what will be deleted. Submitting a request does not delete the account immediately, and uninstalling the app does not delete server data.

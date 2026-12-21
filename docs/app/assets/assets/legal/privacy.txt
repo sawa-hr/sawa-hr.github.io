@@ -1,0 +1,32 @@
+سياسة الخصوصية / Privacy policy | سوة
+
+آخر تحديث / Effective date: 2026-11-28
+
+الجهة المشغلة
+تطبيق سوة لإدارة شؤون العمل والحضور تشغله شركة فيض المحروس. حسابات العمل تنشئها أو تعتمدها جهة العمل؛ لا ينشئ التطبيق حساباً عاماً تلقائياً. تُوجّه طلبات بيانات العمل إلى HR في الشركة المرتبطة بحسابك. أما استفسارات التطبيق العامة فتُوجّه إلى قنوات دعم مشغل سوة.
+
+البيانات والاستخدام
+قد يعالج التطبيق الاسم ومعرف العمل والبريد والهاتف والشركة والدور، والفرق والمهام والورديات وسجلات الحضور، ومعلومات الجهاز اللازمة لتأمين الدخول. تُستخدم هذه البيانات لإدارة العمل، تسجيل الحضور، مزامنة العمليات، الدعم، وحماية الخدمة.
+
+الموقع والقياسات الحيوية
+يطلب الموقع عند استخدام وظائف تتطلب التحقق من مكان العمل. يستخدم Android المصادقة المحلية المتاحة على الجهاز. يستخدم iOS Face ID أو Touch ID عبر نظام Apple ولا يحصل التطبيق على قوالب الوجه أو البصمة. يستخدم Windows Hello على Windows. قد يحفظ التطبيق علامة ربط آمنة على الجهاز. لا ترسل نسخة iOS صورة الوجه إلى التطبيق لأغراض المصادقة.
+
+الخدمات والتخزين
+تستخدم الخدمة Supabase للمصادقة وقاعدة البيانات. قد تحفظ بعض بيانات العمل والعمليات غير المتزامنة محلياً لتتم مزامنتها لاحقاً. تستخدم الاتصالات المشفرة وصلاحيات الحساب والخادم. قد تكشف الخرائط الخارجية بيانات الاتصال وموقع البحث لمزود الخريطة عند طلبها.
+
+الاحتفاظ والحقوق
+تحدد جهة العمل مدد الاحتفاظ بحسب التزاماتها؛ قد تحتفظ بسجلات الحضور أو التدقيق التي يلزم إبقاؤها. يمكنك طلب الوصول أو التصحيح أو حذف الحساب عبر الخيارات داخل التطبيق، وتصل طلبات بيانات العمل إلى HR في شركتك. يتحقق المسؤول من الهوية ويشرح أي بيانات يجب الاحتفاظ بها وسبب ذلك. حذف التطبيق لا يحذف بيانات الخادم. لا ترسل كلمة المرور أو رمز التحقق بالبريد.
+
+Privacy policy | Sawa
+
+Effective date: 2026-11-28
+
+Fayd Al-Mahrous operates Sawa for workforce and attendance management. Work accounts are created or approved by the organization; the app does not automatically create public accounts. For work-data privacy requests, contact the HR/privacy administrator at the company linked to your account. For general app questions, use the Sawa operator's support channel.
+
+The app may process a user's name, work identifier, email, phone, company and role; teams, tasks, shifts and attendance records; and device information needed to secure sign-in. Data is used to administer work, record attendance, synchronize pending actions, provide support and protect the service.
+
+Location is requested when a feature needs workplace verification. Android uses local device authentication. On iOS, Face ID or Touch ID is performed by Apple's operating system; the app does not receive face or fingerprint templates. Windows uses Windows Hello. The app may store a secure device-binding marker. The iOS app does not send face images for authentication.
+
+The service uses Supabase for authentication and its database. Some work data and pending offline actions may be stored locally for later synchronization. Encrypted connections and account/server permissions are used. External maps may receive connection data and a searched location when requested.
+
+The employer sets retention periods based on its obligations and may retain attendance or audit records where required. You can request access, correction or account/data deletion through the in-app options; work-data requests are sent to HR at the company linked to your account. An administrator verifies the request and explains records retained and why. Uninstalling the app does not delete server data. Never email your password or verification code.
